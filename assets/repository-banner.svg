@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2=".8"><stop offset="0" stop-color="#29271f"/><stop offset="1" stop-color="#122c40"/></linearGradient>
+<radialGradient id="vignette"><stop stop-color="#e6c27f" stop-opacity=".2"/><stop offset="1" stop-color="#e6c27f" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1600" height="520" rx="25"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="1600" height="520" fill="url(#shade)"/><ellipse cx="1350" cy="265" rx="520" ry="400" fill="url(#vignette)"/>
+<line x1="92" y1="112" x2="92" y2="357" stroke="#e6c27f" stroke-width="5" opacity="1"/>
+<rect x="1039" y="155" width="275" height="166" rx="12" fill="#4a4230" stroke="#efd9a5" stroke-width="3" opacity="0.95"/><rect x="1092" y="220" width="275" height="166" rx="12" fill="#856c43" stroke="#efd9a5" stroke-width="3" opacity="0.95"/><rect x="1145" y="285" width="275" height="166" rx="12" fill="#b3905d" stroke="#efd9a5" stroke-width="3" opacity="0.95"/><rect x="1246" y="234" width="160" height="103" rx="10" fill="#f7f0d7" stroke="#30291d" stroke-width="2" opacity="1"/><text x="1270" y="296" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="0" fill="#2e302a" >RFID</text><path d="M1410 270 a75 75 0 0 1 75 75" stroke="#eed397" stroke-width="3" fill="none" opacity="0.68" /><path d="M1410 270 a102 102 0 0 1 102 102" stroke="#eed397" stroke-width="3" fill="none" opacity="0.68" /><path d="M1410 270 a133 133 0 0 1 133 133" stroke="#eed397" stroke-width="3" fill="none" opacity="0.68" />
+<rect x="91" y="421" width="120" height="7" rx="3" fill="#e6c27f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="131" y="227" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.6" fill="#fff2d6" >Storage Tags</text>
+<text x="136" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="400" letter-spacing="1.2" fill="#c6d6e5" >Know what’s in the box.</text>
+</g></svg>
